@@ -8,7 +8,8 @@
 body{font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}
 a{color:var(--brand)}.w{max-width:1040px;margin:0 auto;padding:0 18px}
 h1,h2,.logo{font-family:Georgia,'Times New Roman',serif;line-height:1.15}
-.proto{background:var(--sun);font-size:13px;text-align:center;padding:6px 12px}
+.proto{background:var(--sun);font-size:13px;padding:6px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}
+.upd{margin-left:auto;font-weight:700;white-space:nowrap}
 header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 header .w{display:flex;gap:18px;align-items:center;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
 .logo{font-size:24px;font-weight:700;text-decoration:none;color:var(--brand)}.logo b{color:var(--hot)}
@@ -34,7 +35,7 @@ details{background:var(--card);border:1px solid var(--line);border-radius:10px;p
 footer{margin-top:48px;background:var(--ink);color:#c8d0de;padding:30px 0;font-size:14px}footer a{color:#fff}
 @media(max-width:600px){header{position:static}}
 </style></head><body>
-<div class="proto">Prototype. Independent project, not affiliated with Evesham Township. Listings last checked <span id="chk"></span>.</div>
+<div class="proto"><span>Prototype. Independent project, not affiliated with Evesham Township.</span><span class="upd">Last updated <span id="chk"></span></span></div>
 <header><div class="w"><a class="logo" href="#top">The <b>08053</b></a>
 <nav><a href="#week">Events</a><a href="#notices">Township</a><a href="#guide">Guide</a><a href="#new">New here</a><a href="#sources">Sources</a><a href="#faq">FAQ</a></nav>
 <input id="q" type="search" placeholder="Search everything" aria-label="Search everything"></div></header>
